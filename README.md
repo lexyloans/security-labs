@@ -1,7 +1,6 @@
 # Security Labs
 
-A collection of small, reproducible cybersecurity demonstrations with an emphasis on defensive analysis and safe local testing.
-
+A collection of small, Wireshark  Packet InvestigationHigh Level Triage  cybersecurity demonstrations with an emphasis on defensive analysis and safe local testing.  https://youtu.be/sl2KfZVcUc0
 ## Featured Lab: Authentication Log Analyzer
 
 `src/analyze_logs.py` reads newline-delimited JSON authentication logs and reports repeated failed login attempts by source IP.
